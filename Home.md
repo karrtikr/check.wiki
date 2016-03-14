@@ -1,0 +1,140 @@
+## Table of Contents
+
+* [Basic Information](#basic-information)
+* [Personal Background](#personal-background)
+* [The Project](#the-project)
+* [Prototype](#prototype)
+* [Timeline (Tentative)](#timelinetentative)
+* [Notes](#notes)
+* [References](#references)
+
+---
+# About Me   
+
+## Basic Information
+
+**Name:** Kartik Raj<br/>
+**University:** [Indian Institute of Technology, Kanpur](https://en.wikipedia.org/wiki/Indian_Institute_of_Technology_Kanpur)<br/>
+**Major:** Computer Science and Engineering<br/>
+**Email:** kartikr@gmail.com<br/>
+**IRC:** karrtikr,#obf-soc<br/>
+**Github:** [karrtikr](https://www.github.com/karrtikr)<br/>
+**Timezone:** IST (UTC +5:30)<br/>
+
+## Background work and Programming Skills
+
+
+
+#The Project   
+##The Problem and Motivation   
+
+
+
+##The Plan   
+
+Integration doesn't seem to have a single and best way. There are mixed ideas discussed in [#1167](https://github.com/networkx/networkx/issues/1167) to choose the way of implementation.
+As I sum up, there are mainly two ways to do this.
+
+1. 
+2.
+
+My work can be divided into three phases.
+
+####Phase 1: Designing the approach for add-on implementation
+
+
+####Phase 2: Working with two graph libraries and hosting the add-ons on Github
+
+####Phase 3: Working with graph drawing package of NetworkX
+
+
+Additionally I'll be writing tests side by side. Solving all the bugs in the last is really a bad idea as compared to not letting them emerge. However, if any hiccups still persists, I'll try to solve them before merging the final work.
+
+##Prototype
+
+##Timeline(Tentative)   
+
+**Community Bonding Period (27 April - 25 May)**
+
+**Goal**: Community Bonding
+
+* The principle focus in this period would be studying in detail, the functionalities of NetworkX, making notes, so as to compare them with that of the add-ons.
+
+* I'll ask guidance from my mentor upon the functioning of the add-on because that is the most crucial part of my project.
+
+* If possible, I would also start coding in this phase only, so that I get a head-start
+
+**Week 1 - Week 2 (25 May - 9 June)**
+
+**Goal**: Creating the add-on system
+
+* I'll create the general add-on system skeletal. I'll finish when NetworkX will be ready to be implemented with add-ons.
+
+* I'll also draw the skeletal of the sub-repositories. By this week, the first `networkx-<add-on>` will be hosted on Github.
+
+**Week 3 - Week 4 (10 June - 26 June)**
+
+**Goal**: Implementing METIS
+
+* I'll start first with implementing METIS. I'll take [ysitu's](https://www.github.com/ysitu) [work](https://github.com/ysitu/networkx/commit/bd0cf745e327e8410290f5b8f21f98e1d836b59a) as my starting point.
+
+* In this period, I'll be writing Python wrappers of METIS graph partitioning functions.
+
+* I'll also be writing tests along with it
+
+**Mid term Evaluation**
+
+* Having fully functioning add-on sytem with one nontrivial add-on working properly.
+
+* Fix bugs if any
+
+**Week 5 - Week 7 (27 June - 17 July)**
+
+**Goal**: Modifying Lemon Graph Library for use
+
+* Lemon Graph Library has more varied functionalities. This period will be dedicated to studying and modifying the functions to be used.
+
+* As soon as I'll finish modifying the Lemon graph packages, I'll head forward to write code to NetworkX.
+
+**Week 8 - Week 10 (18 July - 7 August)**
+
+**Goal**: Writing code to NetworkX, Writing tests
+
+* In this period I'll be writing Python wrappers of Lemon Graph library functions
+
+* Finishing the add-on after writing tests
+
+**Week 11 - Week 12 (8 August - 21 August)**
+
+**Goal**: Working with NetworkX-Matplotlib
+
+* Remove NetworkX drawing package out of the proper package and implement it as a add-on for NetworkX while it being hosted on github under the umbrella of NetworkX.
+
+* Finishing/fixing bugs for existing add-ons so far.
+
+**Future Work -** Continue working over the add-on system forever. I'll love to see future implementations on it.
+
+I'll be writing my notes through out the progress. Later on I'll write IPython notebook tutorials for the work I'll have done.
+
+I would be able to devote 40 - 50 hours a week during the project, since I have no other big project devoted for the summer. My summer vacations start by 29 April and I'll not be engaged in vacations. My academic year would begin by July 17, but for the first month I would still be able to devote around 40 hours, since there would be no tests/exams.
+
+---
+
+
+### Notes
+
+* I have no commitment during summer which means I'm free to work completely on my project.
+
+* I am very enthusiastic about my work being beneficial to other people in the open source community. I'll keep on seeing the work done by me and fixing issues if they emerge in future.
+
+---
+
+### References
+
+* Overview of graph libraries
+http://lemon.cs.elte.hu/trac/lemon;
+http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
+* Source codes http://people.sc.fsu.edu/~jburkardt/c_src/metis/metis.html;
+http://lemon.cs.elte.hu/trac/lemon/wiki/Downloads
+* Related issues https://github.com/networkx/networkx/issues/1167;
+https://github.com/networkx/networkx/issues/1325
