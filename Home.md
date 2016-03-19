@@ -1,7 +1,7 @@
 ## Table of Contents
 
 * [Basic Information](#basic-information)
-* [Personal Background](#personal-background)
+* [Background work and Programming Skills](#personal-background)
 * [The Project](#the-project)
 * [Prototype](#prototype)
 * [Timeline (Tentative)](#timelinetentative)
@@ -21,9 +21,9 @@
 **Github:** [karrtikr](https://www.github.com/karrtikr)<br/>
 **Timezone:** IST (UTC +5:30)<br/>
 
-## Personal Background
+## Background work and Programming Skills
 
-
+I am a second year student of
 
 #The Project   
 ##The Problem and Motivation   
