@@ -21,7 +21,7 @@
 **Github:** [karrtikr](https://www.github.com/karrtikr)<br/>
 **Timezone:** IST (UTC +5:30)<br/>
 
-## Background work and Programming Skills
+## Personal Background
 
 
 
