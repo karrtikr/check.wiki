@@ -23,11 +23,15 @@
 
 ## Background work and Programming Skills
 
-I am a second year student of
+I am a second year student of IIT Kanpur. I am pursuing a degree in **Computer Science and Engineering**. I am an open reader and have keen interest in Mathematics. I use Ubuntu 15.04 as my primary work machine and Sublime text for development. I am proficient in C and Python. Besides I have experience in Bash, Verilog, Octave, Sqlite and some other scripting languages.
+
+I am familiar with the concept of version control and know how to use Git and Github.
+
+I mainly like python because of its easy usability and designing. It has the ability to shrink lines of code to just one or two sentences. Coming from C, I very comfortably got adapted to python. Python and Data structures are mainly what interests me to this project.
 
 #The Project   
-##The Problem and Motivation   
-
+##The Aim and Motivation   
+The basic motivation of this project is to develop the searching capabilities in ETE tree structures, in particular, the aim is to develop a new ETE module that allows search queries large collections of trees using regular-expression-like-queries. 
 
 
 ##The Plan   
