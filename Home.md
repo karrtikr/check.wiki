@@ -30,8 +30,8 @@ I am familiar with the concept of version control and know how to use Git and Gi
 I mainly like python because of its easy usability and designing. It has the ability to shrink lines of code to just one or two sentences. Coming from C, I very comfortably got adapted to python. Python and Data structures are mainly what interests me to this project.
 
 #The Project   
-##The Aim and Motivation   
-The basic motivation of this project is to develop the searching capabilities in ETE tree structures, in particular, the aim is to develop a new ETE module that allows search queries large collections of trees using regular-expression-like-queries. 
+##The Aim and Motivation
+ETE being a pure python library provides a swift way for people to use it because python doesn't need a compiler, so everything goes smoothly on the python interpreter. The basic motivation of this project is to develop the searching capabilities in ETE tree structures, in particular, the aim is to develop a new ETE module that allows search queries large collections of trees using regular-expression-like-queries. 
 
 
 ##The Plan   
