@@ -16,7 +16,7 @@
 **Name:** Kartik Raj<br/>
 **University:** [Indian Institute of Technology, Kanpur](https://en.wikipedia.org/wiki/Indian_Institute_of_Technology_Kanpur)<br/>
 **Major:** Computer Science and Engineering<br/>
-**Email:** kartikr@gmail.com<br/>
+**Email:** kartik.rajjj@gmail.com<br/>
 **IRC:** karrtikr,#obf-soc<br/>
 **Github:** [karrtikr](https://www.github.com/karrtikr)<br/>
 **Timezone:** IST (UTC +5:30)<br/>
