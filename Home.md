@@ -16,7 +16,7 @@
 **University:** [Indian Institute of Technology, Kanpur](https://en.wikipedia.org/wiki/Indian_Institute_of_Technology_Kanpur)<br/>
 **Major:** Computer Science and Engineering<br/>
 **Email:** kartik.rajjj@gmail.com<br/>
-**IRC:** karrtikr,#obf-soc<br/>
+**IRC:** karrtikr<br/>
 **Github:** [karrtikr](https://www.github.com/karrtikr)<br/>
 **Timezone:** IST (UTC +5:30)<br/>
 
@@ -64,7 +64,20 @@ function arguments = {}
 
 ####Phase 3: Developing a way to auto generate patterns from a bunch of real trees
 
+Once we have developed our vocabulary of patterns, it would be nice to be able to automatically generate patterns from group of trees which would enable one to find more trees of its kind. I plan to do it in 2 steps:
+
+1. First we need to identify the attributes that make a bunch of trees distinguishable from the other. I plan to do this by encoding tree and node properties properly and then further use simple matching learning techniques to detect the attributes relevant to the purpose. This would serve as our default attributes as long as user forces other conditions.
+2. One those properties are detected, the next thing we have to do in our algorithm is to first detect the "skeleton for our output pattern". We would want the skeleton to be the largest possible so our tree family for the pattern can be made more distinguishable. If our attributes doesn't fit appropriately to our skeleton, we will try the next possible smaller skeleton for our bunch of trees.
+
+These are our default steps. We would want to make this technique more flexible by letting the user decide for which set of attributes he wants to generate patterns. For instance: use only topology, topology+node distances, etc
+
 ####Phase 4: Integrating the framework as a new ETE module which includes unitests and documentation
+
+The extension should provide a command line tool as well as a Python API based usage, like in other ETE features. Like other ETE features, after API is ready, a cmd line tool can be created. Check the one available now: 
+https://github.com/etetoolkit/ete/tree/master/ete3/tools
+
+we would like to have an ete_search.py tool
+
 
 ####Phase 5: Developing a visualization framework to highlight tree matches and differences
 
