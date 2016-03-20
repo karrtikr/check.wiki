@@ -31,10 +31,18 @@ I mainly like python because of its easy usability and designing. It has the abi
 
 #The Project   
 ##The Aim and Motivation
-ETE being a pure python library provides a swift way for people to use it because python doesn't need a compiler, so everything goes smoothly on the python interpreter. The basic motivation of this project is to develop the searching capabilities in ETE tree structures, in particular, the aim is to develop a new ETE module that allows search queries large collections of trees using regular-expression-like-queries. 
+ETE being a pure python library provides a swift way for people to use it because python doesn't need a compiler, so everything goes smoothly on the python interpreter. The basic motivation of this project is to develop the searching capabilities in ETE tree structures, in particular, the aim is to develop a new ETE module that allows search queries large collections of trees using regular-expression-like-queries. Permitting this would extend the applications of this framework and will enable users to perform complex queries specially in the Phylogenomics field.
 
 
-##The Plan   
+##Ideas and Plan   
+
+My work can be divided into 5 phases:
+
+####Phase 1
+####Phase 1
+####Phase 1
+####Phase 1
+
 
 Integration doesn't seem to have a single and best way. There are mixed ideas discussed in [#1167](https://github.com/networkx/networkx/issues/1167) to choose the way of implementation.
 As I sum up, there are mainly two ways to do this.
