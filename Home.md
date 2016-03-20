@@ -3,7 +3,6 @@
 * [Basic Information](#basic-information)
 * [Background work and Programming Skills](#personal-background)
 * [The Project](#the-project)
-* [Prototype](#prototype)
 * [Timeline (Tentative)](#timelinetentative)
 * [Notes](#notes)
 * [References](#references)
@@ -38,31 +37,28 @@ ETE being a pure python library provides a swift way for people to use it becaus
 
 My work can be divided into 5 phases:
 
-####Phase 1
-####Phase 1
-####Phase 1
-####Phase 1
+####Phase 1: Implementing the search engine
+
+The aim in this phase will to implement the most optimal way to find matches. As of my current work plan, the matcher used to search will be recursive, i.e matching for a particular node and its children in the tree with the pattern will be done recursively. Now few improvements that I plan to make in this are:
+
+1. **Reducing number of recursive calls:** The main idea is to invoke heuristics improvements so that our matcher visits only the necessary nodes to find an optimal solution. One idea could be to scan the search pattern before checking it with the nodes, and if we know that certain conditions could never be met, we could omit such nodes. Another could be to assign some sort of priority to each node using learning techniques and visit the nodes in that order. 
+
+2. **Parallelisation:** Putting simply, by parellelisation I mean that is to match our pattern with several trees simultaneously. We would be converting set of sequential instructions into a multi-threaded instruction which would utilize multiple processors simultaneously enhancing the performance many-folds. Its implementation will greatly enhance performance to scan large collections of trees as the current database host millions of those.
+
+####Phase 2: Developing a vocabulary of patterns which permit regular-expression-like-queries
 
 
-Integration doesn't seem to have a single and best way. There are mixed ideas discussed in [#1167](https://github.com/networkx/networkx/issues/1167) to choose the way of implementation.
-As I sum up, there are mainly two ways to do this.
 
-1. 
-2.
+####Phase 3: Developing a way to auto generate patterns from a bunch of real trees
 
-My work can be divided into three phases.
+####Phase 4: Integrating the framework as a new ETE module which includes unitests and documentation
 
-####Phase 1: Designing the approach for add-on implementation
+####Phase 5: Developing a visualization framework to highlight tree matches and differences
 
-
-####Phase 2: Working with two graph libraries and hosting the add-ons on Github
-
-####Phase 3: Working with graph drawing package of NetworkX
+regarding the visualization, I was thinking more on a face-to-face representation of two trees, where matching the partitions can be highlighted or, similarly, I layout that permits to highlight what parts of a tree pattern are found in a given tree... But this is an optional task.
 
 
 Additionally I'll be writing tests side by side. Solving all the bugs in the last is really a bad idea as compared to not letting them emerge. However, if any hiccups still persists, I'll try to solve them before merging the final work.
-
-##Prototype
 
 ##Timeline(Tentative)   
 
