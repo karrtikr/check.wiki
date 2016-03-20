@@ -48,7 +48,6 @@ The aim in this phase will to implement the most optimal way to find matches. As
 ####Phase 2: Developing a vocabulary of patterns which permit regular-expression-like-queries
 
 The syntax of the pattern should be a reasonable compromise between usability and functionality. Moreover, tree patterns should allow common operators and must have a basic language to permit user defined functions and filters. Keeping these things in mind, as of now I am proposing the following vocabulary to my patterns:
-
 `@ = target node
 
 
@@ -59,8 +58,8 @@ OPERATORS >= > < <= != == ~= IN
 custom functions
 @leaf
 @size
-@contains 
-function arguments = {}`
+@contains `
+function arguments = {}
 
 ####Phase 3: Developing a way to auto generate patterns from a bunch of real trees
 
