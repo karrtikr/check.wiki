@@ -64,7 +64,7 @@ The aim in this phase will to implement the most optimal way to find matches. As
 
 2. **Parallelisation:** Putting simply, by parellelisation I mean that is to match our pattern with several trees simultaneously. We would be converting set of sequential instructions into a multi-threaded instruction which would utilize multiple processors simultaneously enhancing the performance many-folds. Its implementation will greatly enhance performance to scan large collections of trees as the current database host millions of those.
 
-3. **Algorithmic improvement:** Although I haven't really found an improvement as of now, there could be possibilities. For example, while checking each children node recursively I am permutating the childrens in my pattern, and the matching the pattern with children nodes for each permutation. Suppose if number of children are 'n', there are n! permutations to check for childrens of each node that is to matched. And if the tree is large, this could be slight of a problem.
+3. **Algorithmic improvement:** Although I haven't really found an improvement as of now, there could be possibilities. For example, while checking each children node recursively I am permutating the childrens in my pattern, and the matching each permutation of my pattern with children nodes. Suppose if number of children are 'n', there are n! permutations to check for childrens of each node that is to matched. And if the tree is large, this could be slight of a problem.
 
 
 ####Phase 3: Developing a way to auto generate patterns from a bunch of real trees
