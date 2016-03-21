@@ -81,17 +81,19 @@ Once we have developed our vocabulary of patterns, it would be nice to be able t
 The following prototype in combination with learning may help traversing to lower skeletons, although I need to construct the functionalities needed for the purpose:
 
 ```python
-topology=get_topology([tree1,tree2,tree3])
-
-def get_topology(*args):
-	skeletons=[]
-	for tree in args:
-		skeleton=get_skeleton(tree)
-		#get_skeleton returns the topology for the tree, for eg. ((,),) for ((A,B),C)
-		skeletons.append(skeleton)
-        while """topology do not fit appropiately"""
-	        topology=find_next_largest_possible_common_substring_ensuring_topological_structure(skeletons)
-	return topology
+class PatternExtractor(Tree):
+	...
+	topology=self.get_topology([tree1,tree2,tree3])
+	...
+	def get_topology(self,*args):
+		skeletons=[]
+		for tree in args:
+			skeleton=get_skeleton(tree)
+			#get_skeleton returns the topology for the tree, for eg. ((,),) for ((A,B),C)
+			skeletons.append(skeleton)
+	        while """topology do not fit appropiately""":
+	                topology=find_next_largest_possible_common_substring_ensuring_topological_structure(skeletons)
+		return topology
 ```
 
 This would serve as our default attributes as long as user forces other conditions. We would want to make this technique more flexible by letting the user decide for which set of attributes he wants to generate patterns. For instance: use only topology, topology+node distances, etc. The declarative prototype will be like,
