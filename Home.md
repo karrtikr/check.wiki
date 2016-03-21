@@ -80,7 +80,6 @@ Once we have developed our vocabulary of patterns, it would be nice to be able t
 * When we encounter a subclass(eg. of 100 trees), we would see in which groups it lies in, so that we can get the distinctive attributes of those 100 trees. If the trees lie in multiple groups, the next thing we have to do in our algorithm is to first detect the "appropriate skeleton(topology) for our output pattern". If our attributes doesn't fit appropriately to our skeleton, we will try the next most likely smaller skeleton for our bunch of trees.
 
 
-
 This would serve as our default attributes as long as user forces other conditions. We would want to make this technique more flexible by letting the user decide for which set of attributes he wants to generate patterns. For instance: use only topology, topology+node distances, etc
 
 
