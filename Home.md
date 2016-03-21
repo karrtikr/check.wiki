@@ -169,7 +169,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 **Week 8 - Week 10 (27 June - 3 July)**
 
-**Goal**: Writing code to NetworkX, Writing tests
+**Goal**: Developing the visualization framework
 
 * In this period I'll be writing Python wrappers of Lemon Graph library functions
 
@@ -177,7 +177,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 **Week 11 - Week 12 (4 July - 17 July)**
 
-**Goal**: Working with NetworkX-Matplotlib
+**Goal**: Developing the visualization framework
 
 * Remove NetworkX drawing package out of the proper package and implement it as a add-on for NetworkX while it being hosted on github under the umbrella of NetworkX.
 
@@ -187,25 +187,23 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 I'll be writing my notes through out the progress. Later on I'll write IPython notebook tutorials for the work I'll have done.
 
-I would be able to devote 40 - 50 hours a week during the project, since I have no other big project devoted for the summer. My summer vacations start by 29 April and I'll not be engaged in vacations. My academic year would begin by July 17, but for the first month I would still be able to devote around 40 hours, since there would be no tests/exams.
-
----
+I would be able to devote 40 - 50 hours a week during the project, since I have no other big project devoted for the summer. My summer vacations start by 29 April and I'll not be engaged in vacations. My academic year would begin by July 23, however it won't be a issue as I won't have any tests or exams then.
 
 
 ### Notes
 
-* I have no commitment during summer which means I'm free to work completely on my project.
+* I have no major commitments for this summer and I am positive that I will be able to contribute for about 40-50 hours a week for the project. I will try my best and would hard to complete the optional goal as well.
 
 * I am very enthusiastic about my work being beneficial to other people in the open source community. I'll keep on seeing the work done by me and fixing issues if they emerge in future.
 
----
+
 
 ### References
 
-* Overview of graph libraries
-http://lemon.cs.elte.hu/trac/lemon;
-http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
-* Source codes http://people.sc.fsu.edu/~jburkardt/c_src/metis/metis.html;
-http://lemon.cs.elte.hu/trac/lemon/wiki/Downloads
-* Related issues https://github.com/networkx/networkx/issues/1167;
-https://github.com/networkx/networkx/issues/1325
+* Cluster Analysis
+https://en.wikipedia.org/wiki/Cluster_analysis
+* Pattern Recognition
+https://en.wikipedia.org/wiki/Pattern_recognition
+* Project idea: http://obf.github.io/GSoC/ideas/#tree-searching-using-regular-expression-like-queries
+* Source code: https://github.com/etetoolkit/ete
+* Prototype: https://github.com/etetoolkit/treematcher
