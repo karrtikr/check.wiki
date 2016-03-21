@@ -73,7 +73,12 @@ Once we have developed our vocabulary of patterns, it would be nice to be able t
 
 These are our default steps. We would want to make this technique more flexible by letting the user decide for which set of attributes he wants to generate patterns. For instance: use only topology, topology+node distances, etc
 
+For instance, given a collection of 20k trees, and a subclass of 100 trees,(1) we could learn and divide my collection of 20k trees into many groups by assigning a label to each tree(using clustering in unsupervised learning), and have a rough pattern for each group.(2) When we encounter a subclass we would see in which groups it lies in, so that we can get the distinctive attributes of those 100 trees.
 
+(1) Cluster analysis in unsupervised learning can be used for this purpose
+
+
+for the auto pattern task, you only need to scan sets of real trees. For instance, given a collection of 20k trees, and a subclass of 100 trees, could we identify what are the distinctive attributes of those 100 trees? If so, we should be able to generate a pattern expression that permits to find other trees of its kind. 
 
 
 
@@ -106,14 +111,11 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 **Goal**: Developing the full vocabulary for my patterns
 
-* I'll create the full documentation on my vocabulary for patterns.
-* I'll create the general add-on system skeletal. I'll finish when NetworkX will be ready to be implemented with add-ons.
+* I'll initiate the creating the documentation of my vocabulary for patterns.
 
-* I'll also draw the skeletal of the sub-repositories. By this week, the first `networkx-<add-on>` will be hosted on Github.
+**Week 3 - Week 4 (6 June - 19 June)**
 
-**Week 3 - Week 4 (10 June - 26 June)**
-
-**Goal**: Implementing METIS
+**Goal**: 
 
 * I'll start first with implementing METIS. I'll take [ysitu's](https://www.github.com/ysitu) [work](https://github.com/ysitu/networkx/commit/bd0cf745e327e8410290f5b8f21f98e1d836b59a) as my starting point.
 
