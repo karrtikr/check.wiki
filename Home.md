@@ -72,18 +72,23 @@ Once we have developed our vocabulary of patterns, it would be nice to be able t
 These are our default steps. We would want to make this technique more flexible by letting the user decide for which set of attributes he wants to generate patterns. For instance: use only topology, topology+node distances, etc
 
 
-The extension should provide a command line tool as well as a Python API based usage, like in other ETE features. Like other ETE features, after API is ready, a cmd line tool can be created. Check the one available now: 
-https://github.com/etetoolkit/ete/tree/master/ete3/tools
 
-we would like to have an ete_search.py tool
+
+
 
 
 ####Phase 4: Developing a visualization framework to highlight tree matches and differences
 
+
 regarding the visualization, I was thinking more on a face-to-face representation of two trees, where matching the partitions can be highlighted or, similarly, I layout that permits to highlight what parts of a tree pattern are found in a given tree... But this is an optional task.
 
 
-Additionally I'll be writing tests side by side. Solving all the bugs in the last is really a bad idea as compared to not letting them emerge. However, if any hiccups still persists, I'll try to solve them before merging the final work.
+I have planned to develop the Python API based usage for my search ETE feature along with all of the phases. Additionally I'll be writing tests side by side. Solving all the bugs in the last is really a bad idea as compared to not letting them emerge. However, if any hiccups still persists, I'll try to solve them before merging the final work.
+
+Like other ETE features, after API is ready, creating a command line tool is simple too. It just calls a function and then the process proceeds. In setup.py one can see something like entry_points which define the command line tool, it would be ete_search.py in our case.
+
+
+
 
 ##Timeline(Tentative)   
 
