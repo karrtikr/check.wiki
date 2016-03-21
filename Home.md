@@ -3,6 +3,7 @@
 * [Basic Information](#basic-information)
 * [Background work and Programming Skills](#personal-background)
 * [The Project](#the-project)
+* [Prototype and examples](#prototype)
 * [Timeline (Tentative)](#timelinetentative)
 * [Notes](#notes)
 * [References](#references)
@@ -82,29 +83,27 @@ These are our default steps. We would want to make this technique more flexible 
 
 regarding the visualization, I was thinking more on a face-to-face representation of two trees, where matching the partitions can be highlighted or, similarly, I layout that permits to highlight what parts of a tree pattern are found in a given tree... But this is an optional task.
 
+####Common works
 
 I have planned to develop the Python API based usage for my search ETE feature along with all of the phases. Additionally I'll be writing tests side by side. Solving all the bugs in the last is really a bad idea as compared to not letting them emerge. However, if any hiccups still persists, I'll try to solve them before merging the final work.
 
 Like other ETE features, after API is ready, creating a command line tool is simple too. It just calls a function and then the process proceeds. In setup.py one can see something like entry_points which define the command line tool, it would be ete_search.py in our case.
 
-
-
-
 ##Timeline(Tentative)   
 
-**Community Bonding Period (27 April - 25 May)**
+**Community Bonding Period (April 22 - May 22)**
 
 **Goal**: Community Bonding
 
-* The principle focus in this period would be studying in detail, the functionalities of NetworkX, making notes, so as to compare them with that of the add-ons.
+* The principle focus in this period would be studying the ETE framework in detail, making notes on to which things I can further extend my search engine.
 
-* I'll ask guidance from my mentor upon the functioning of the add-on because that is the most crucial part of my project.
+* I'll ask guidance from my mentor and exactly fix the syntax for my patterns so I don't have much hesitation implementing it later.
 
 * If possible, I would also start coding in this phase only, so that I get a head-start
 
-**Week 1 - Week 2 (25 May - 9 June)**
+**Week 1 - Week 2 (23 May - 5 June)**
 
-**Goal**: Creating the add-on system
+**Goal**: Developing the full vocabulary for my patterns
 
 * I'll create the general add-on system skeletal. I'll finish when NetworkX will be ready to be implemented with add-ons.
 
