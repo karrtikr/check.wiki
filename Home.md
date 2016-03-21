@@ -74,7 +74,7 @@ Once we have developed our vocabulary of patterns, it would be nice to be able t
 
 * One thing to note here is that the topology attribute is going to play a major role in deciding our pattern. We would want the topology to be the largest possible so our tree family for the pattern can be made more distinguishable. So, we could give our learning technique a head start by giving priority to largest possible topologies initially.
 
-* Once those properties are detected, for instance, for a given collection of 20k trees, and a subclass of 100 trees, we would then learn and divide my collection of 20k trees into many groups by assigning a label to each tree(using clustering in unsupervised learning), and will have a rough pattern for each group.
+* Once those properties are detected, for instance, for a given collection of 20k trees, and a subclass of 100 trees, we would then learn and divide my collection of 20k trees into many groups by assigning a label to each tree(using clustering in unsupervised learning), and also have a rough pattern for each group.
 
 * When we encounter a subclass(eg. of 100 trees), we would see in which groups it lies in, so that we can get the distinctive attributes of those 100 trees. If the trees lie in multiple groups, say 10 groups, the next thing we have to do in our algorithm is to first detect the "largest appropriate skeleton(topology) for our output pattern". We could use the rough pattern for each group to extract the final pattern. If our attributes doesn't fit appropriately to our skeleton, we will try the next most likely smaller skeleton for our bunch of trees.
 
