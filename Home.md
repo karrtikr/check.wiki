@@ -23,7 +23,7 @@
 
 ## Background work and Programming Skills
 
-I am a second year student of IIT Kanpur. I am pursuing a degree in **Computer Science and Engineering**. Mathematics has always been my favourite along with which I keep learning from diversified subjects. I prefer Ubuntu 15.04 as my primary work machine and Sublime text for development .Being proficient in C and Python I am skilled in Bash, Verilog, Octave, Sqlite and some other scripting languages.
+I am a second year student of IIT Kanpur. I am pursuing a degree in **Computer Science and Engineering**. Mathematics has always been my favourite along with which I keep learning from diversified subjects. I prefer Ubuntu 15.04 as my primary work machine and Sublime text for development. Being proficient in C and Python I am skilled in Bash, Verilog, Octave, Sqlite and some other scripting languages.
 
 I am familiar with the concept of version control and know how to use Git and Github.
 
@@ -129,7 +129,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * I'll ask guidance from my mentor and exactly fix the syntax for my patterns so that I don't have much hesitation implementing it later.
 
-* If possible, I would also start coding in this phase only, so that I get a head-start
+* If possible, I would also start coding in this phase only, so that I get a head-start.
 
 **Week 1 - Week 2 (23 May - 5 June)**
 
@@ -137,31 +137,37 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * I'll initiate the creating the documentation of my vocabulary for patterns.
 
+* I'll code to convert user's input string to a pattern that can be evaluated by the eval function used in the prototype.
+
 **Week 3 - Week 4 (6 June - 19 June)**
 
-**Goal**: 
+**Goal**: Developing the search engine
 
-* I'll start first with implementing METIS. I'll take [ysitu's](https://www.github.com/ysitu) [work](https://github.com/ysitu/networkx/commit/bd0cf745e327e8410290f5b8f21f98e1d836b59a) as my starting point.
+* I'll start first with implementing the basic search. I'll take [jaime's](https://github.com/jhcepas) [work](https://github.com/etetoolkit/treematcher) as my starting point.
 
-* In this period, I'll be writing Python wrappers of METIS graph partitioning functions.
+* In this period, I'll try invoking some heuristic improvements.
 
-* I'll also be writing tests along with it
+* I'll also be testing my work side by side.
 
 **Mid term Evaluation**
 
-* Having fully functioning add-on sytem with one nontrivial add-on working properly.
+* I'll implement parellisation and other algorithm improvements if any.
 
 * Fix bugs if any
 
-**Week 5 - Week 7 (27 June - 17 July)**
+**Week 5 - Week 7 (20 June - 26 June)**
 
-**Goal**: Modifying Lemon Graph Library for use
+**Goal**: Developing the way to auto generate patterns
 
-* Lemon Graph Library has more varied functionalities. This period will be dedicated to studying and modifying the functions to be used.
+* Not less to say this will be not be a easy task and I will require some expertise and guidance.
 
-* As soon as I'll finish modifying the Lemon graph packages, I'll head forward to write code to NetworkX.
+* I'll ask guidance of my mentor and will learn more on matching learning and data mining.
 
-**Week 8 - Week 10 (18 July - 7 August)**
+* I'll will follow the steps as described in 'Phase 3' and would implement the improvements as directed by my mentor.
+
+* I will writing my ETE module and all the tests side by side.
+
+**Week 8 - Week 10 (27 June - 3 July)**
 
 **Goal**: Writing code to NetworkX, Writing tests
 
@@ -169,7 +175,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * Finishing the add-on after writing tests
 
-**Week 11 - Week 12 (8 August - 21 August)**
+**Week 11 - Week 12 (4 July - 17 July)**
 
 **Goal**: Working with NetworkX-Matplotlib
 
