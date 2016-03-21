@@ -68,12 +68,16 @@ The aim in this phase will to implement the most optimal way to find matches. As
 
 Once we have developed our vocabulary of patterns, it would be nice to be able to automatically generate patterns from group of trees which would enable one to find more trees of its kind. I plan to do it in 2 steps:
 
-1. First we need to identify the attributes that make a bunch of trees distinguishable from the other. I plan to do this by encoding tree and node properties properly and then further use simple matching learning techniques to detect the attributes relevant to the purpose. This would serve as our default attributes as long as user forces other conditions.
+1. First we need to identify the attributes that make a bunch of trees distinguishable from the other. I plan to do this by encoding tree and node properties properly and then further use simple matching learning techniques to detect the attributes relevant to the purpose.
+For instance, given a collection of 20k trees, and a subclass of 100 trees,(i) we could learn and divide my collection of 20k trees into many groups by assigning a label to each tree(using clustering in unsupervised learning), and have a rough pattern for each group.(ii) When we encounter a subclass we would see in which groups it lies in, so that we can get the distinctive attributes of those 100 trees.
+
+This would serve as our default attributes as long as user forces other conditions.
+
 2. One those properties are detected, the next thing we have to do in our algorithm is to first detect the "skeleton for our output pattern". We would want the skeleton to be the largest possible so our tree family for the pattern can be made more distinguishable. If our attributes doesn't fit appropriately to our skeleton, we will try the next possible smaller skeleton for our bunch of trees.
 
 These are our default steps. We would want to make this technique more flexible by letting the user decide for which set of attributes he wants to generate patterns. For instance: use only topology, topology+node distances, etc
 
-For instance, given a collection of 20k trees, and a subclass of 100 trees,(1) we could learn and divide my collection of 20k trees into many groups by assigning a label to each tree(using clustering in unsupervised learning), and have a rough pattern for each group.(2) When we encounter a subclass we would see in which groups it lies in, so that we can get the distinctive attributes of those 100 trees.
+
 
 (1) Cluster analysis in unsupervised learning can be used for this purpose
 
