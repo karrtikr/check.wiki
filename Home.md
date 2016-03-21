@@ -38,15 +38,7 @@ ETE being a pure python library provides a swift way for people to use it becaus
 
 My work can be divided into 4 phases:
 
-####Phase 1: Implementing the search engine
-
-The aim in this phase will to implement the most optimal way to find matches. As of my current work plan, the matcher used to search will be recursive, i.e matching for a particular node and its children in the tree with the pattern will be done recursively. Now few improvements that I plan to make in this are:
-
-1. **Reducing number of recursive calls:** The main idea is to invoke heuristics improvements so that our matcher visits only the necessary nodes to find an optimal solution. One idea could be to scan the search pattern before checking it with the nodes, and if we know that certain conditions could never be met, we could omit such nodes. Another could be to assign some sort of priority to each node using learning techniques and visit the nodes in that order. 
-
-2. **Parallelisation:** Putting simply, by parellelisation I mean that is to match our pattern with several trees simultaneously. We would be converting set of sequential instructions into a multi-threaded instruction which would utilize multiple processors simultaneously enhancing the performance many-folds. Its implementation will greatly enhance performance to scan large collections of trees as the current database host millions of those.
-
-####Phase 2: Developing a vocabulary of patterns which permit regular-expression-like-queries
+####Phase 1: Developing a vocabulary of patterns which permit regular-expression-like-queries
 
 The syntax of the pattern should be a reasonable compromise between usability and functionality. Moreover, tree patterns should allow common operators and must have a basic language to permit user defined functions and filters. Keeping these things in mind, as of now I am proposing the following vocabulary to my patterns:
 
@@ -62,6 +54,15 @@ custom functions
 @contains
 function arguments = {}
 ```
+
+
+####Phase 2: Implementing the search engine
+
+The aim in this phase will to implement the most optimal way to find matches. As of my current work plan, the matcher used to search will be recursive, i.e matching for a particular node and its children in the tree with the pattern will be done recursively. Now few improvements that I plan to make in this are:
+
+1. **Reducing number of recursive calls:** The main idea is to invoke heuristics improvements so that our matcher visits only the necessary nodes to find an optimal solution. One idea could be to scan the search pattern before checking it with the nodes, and if we know that certain conditions could never be met, we could omit such nodes. Another could be to assign some sort of priority to each node using learning techniques and visit the nodes in that order. 
+
+2. **Parallelisation:** Putting simply, by parellelisation I mean that is to match our pattern with several trees simultaneously. We would be converting set of sequential instructions into a multi-threaded instruction which would utilize multiple processors simultaneously enhancing the performance many-folds. Its implementation will greatly enhance performance to scan large collections of trees as the current database host millions of those.
 
 ####Phase 3: Developing a way to auto generate patterns from a bunch of real trees
 
@@ -97,7 +98,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * The principle focus in this period would be studying the ETE framework in detail, making notes on to which things I can further extend my search engine.
 
-* I'll ask guidance from my mentor and exactly fix the syntax for my patterns so I don't have much hesitation implementing it later.
+* I'll ask guidance from my mentor and exactly fix the syntax for my patterns so that I don't have much hesitation implementing it later.
 
 * If possible, I would also start coding in this phase only, so that I get a head-start
 
@@ -105,6 +106,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 **Goal**: Developing the full vocabulary for my patterns
 
+* I'll create the full documentation on my vocabulary for patterns.
 * I'll create the general add-on system skeletal. I'll finish when NetworkX will be ready to be implemented with add-ons.
 
 * I'll also draw the skeletal of the sub-repositories. By this week, the first `networkx-<add-on>` will be hosted on Github.
