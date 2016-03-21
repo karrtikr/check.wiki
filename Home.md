@@ -35,7 +35,7 @@ ETE being a pure python library provides a swift way for people to use it becaus
 
 ##Ideas and Plan   
 
-My work can be divided into 5 phases:
+My work can be divided into 4 phases:
 
 ####Phase 1: Implementing the search engine
 
@@ -71,7 +71,6 @@ Once we have developed our vocabulary of patterns, it would be nice to be able t
 
 These are our default steps. We would want to make this technique more flexible by letting the user decide for which set of attributes he wants to generate patterns. For instance: use only topology, topology+node distances, etc
 
-####Phase 4: Integrating the framework as a new ETE module which includes unitests and documentation
 
 The extension should provide a command line tool as well as a Python API based usage, like in other ETE features. Like other ETE features, after API is ready, a cmd line tool can be created. Check the one available now: 
 https://github.com/etetoolkit/ete/tree/master/ete3/tools
@@ -79,7 +78,7 @@ https://github.com/etetoolkit/ete/tree/master/ete3/tools
 we would like to have an ete_search.py tool
 
 
-####Phase 5: Developing a visualization framework to highlight tree matches and differences
+####Phase 4: Developing a visualization framework to highlight tree matches and differences
 
 regarding the visualization, I was thinking more on a face-to-face representation of two trees, where matching the partitions can be highlighted or, similarly, I layout that permits to highlight what parts of a tree pattern are found in a given tree... But this is an optional task.
 
