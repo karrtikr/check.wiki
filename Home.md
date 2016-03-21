@@ -183,7 +183,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * Finishing/fixing bugs for existing add-ons so far.
 
-**Future Work -** Continue working over the add-on system forever. I'll love to see future implementations on it.
+**Future Work -** Continue working over the developed framework forever. I'll love to see future implementations on it.
 
 I'll be writing my notes through out the progress. Later on I'll write IPython notebook tutorials for the work I'll have done.
 
