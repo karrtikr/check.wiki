@@ -77,10 +77,15 @@ Once we have developed our vocabulary of patterns, it would be nice to be able t
 * One thing to note here is that the topology attribute is going to play a major role in deciding our pattern. We would want the topology to be the largest possible so our tree family for the pattern can be made more distinguishable. So, we could give our learning technique a head start by giving priority to largest possible topologies initially.
 
 
-* When we encounter a subclass(eg. of 100 trees), we would see in which groups it lies in, so that we can get the distinctive attributes of those 100 trees. If the trees lie in multiple groups, the next thing we have to do in our algorithm is to first detect the "appropriate skeleton(topology) for our output pattern". If our attributes doesn't fit appropriately to our skeleton, we will try the next most likely smaller skeleton for our bunch of trees.
+* When we encounter a subclass(eg. of 100 trees), we would see in which groups it lies in, so that we can get the distinctive attributes of those 100 trees. If the trees lie in multiple groups, the next thing we have to do in our algorithm is to first detect the "largest appropriate skeleton(topology) for our output pattern". If our attributes doesn't fit appropriately to our skeleton, we will try the next most likely smaller skeleton for our bunch of trees.
 
+This would serve as our default attributes as long as user forces other conditions. We would want to make this technique more flexible by letting the user decide for which set of attributes he wants to generate patterns. For instance: use only topology, topology+node distances, etc. The declarative prototype will be like,
 
-This would serve as our default attributes as long as user forces other conditions. We would want to make this technique more flexible by letting the user decide for which set of attributes he wants to generate patterns. For instance: use only topology, topology+node distances, etc
+```python
+custom_attributes=[species,named_lineage]
+pattern=extract_pattern([tree1,tree2,tree3],default=True,custom_attributes)
+#default takes True if the basis of commonalities detected should include default attributes detected by our learning techniques, else False
+```
 
 
 ####Phase 4: Developing a visualization framework to highlight tree matches and differences
