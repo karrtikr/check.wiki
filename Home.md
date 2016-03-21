@@ -23,11 +23,11 @@
 
 ## Background work and Programming Skills
 
-I am a second year student of IIT Kanpur. I am pursuing a degree in **Computer Science and Engineering**. I am an open reader and have keen interest in Mathematics. I use Ubuntu 15.04 as my primary work machine and Sublime text for development. I am proficient in C and Python. Besides I have experience in Bash, Verilog, Octave, Sqlite and some other scripting languages.
+I am a second year student of IIT Kanpur. I am pursuing a degree in **Computer Science and Engineering**. Mathematics has always been my favourite along with which I keep learning from diversified subjects. I prefer Ubuntu 15.04 as my primary work machine and Sublime text for development .Being proficient in C and Python I am skilled in Bash, Verilog, Octave, Sqlite and some other scripting languages.
 
 I am familiar with the concept of version control and know how to use Git and Github.
 
-I mainly like python because of its easy usability and designing. It has the ability to shrink lines of code to just one or two sentences. Coming from C, I very comfortably got adapted to python. Python and Data structures are mainly what interests me to this project.
+Python has always been my first choice because of its flexible usability and designing. It has the ability to shrink lines of code to just one or two sentences. The experience of using C has always helped in taking python to the next level. What captures my interest in the featured project is I can lend a good amount of my expertise of python and data structure over here, as well as learn through the challenges to add it to my knowledge bank.
 
 #The Project   
 ##The Aim and Motivation
@@ -69,11 +69,15 @@ The aim in this phase will to implement the most optimal way to find matches. As
 Once we have developed our vocabulary of patterns, it would be nice to be able to automatically generate patterns from group of trees which would enable one to find more trees of its kind. I plan to do it in 2 steps:
 
 1. First we need to identify the attributes that make a bunch of trees distinguishable from the other. I plan to do this by encoding tree and node properties properly and then further use simple matching learning techniques to detect the attributes relevant to the purpose.
-For instance, given a collection of 20k trees, and a subclass of 100 trees,(i) we could learn and divide my collection of 20k trees into many groups by assigning a label to each tree(using clustering in unsupervised learning), and have a rough pattern for each group.(ii) When we encounter a subclass we would see in which groups it lies in, so that we can get the distinctive attributes of those 100 trees.
+For instance, given a collection of 20k trees, and a subclass of 100 trees, we would learn and divide my collection of 20k trees into many groups by assigning a label to each tree(using clustering in unsupervised learning), and have a rough pattern for each group. One trivial algorithm to do so is, by considering each subset of our attributes. Each new subset is used to train a model, which is tested on a hold-out set. Counting the number of mistakes made on that hold-out set will give the error rate of the model and then we can choose the model with minimum error rate. Although this is computationally very intensive, but it will provide the best performing feature set for that particular type of model.
+
+When we encounter a subclass, we would see in which groups it lies in, so that we can get the distinctive attributes of those 100 trees.
 
 This would serve as our default attributes as long as user forces other conditions.
 
 2. One those properties are detected, the next thing we have to do in our algorithm is to first detect the "skeleton for our output pattern". We would want the skeleton to be the largest possible so our tree family for the pattern can be made more distinguishable. If our attributes doesn't fit appropriately to our skeleton, we will try the next possible smaller skeleton for our bunch of trees.
+
+
 
 These are our default steps. We would want to make this technique more flexible by letting the user decide for which set of attributes he wants to generate patterns. For instance: use only topology, topology+node distances, etc
 
@@ -81,7 +85,7 @@ These are our default steps. We would want to make this technique more flexible 
 
 (1) Cluster analysis in unsupervised learning can be used for this purpose
 
-
+enhanced generalization by reducing overfitting
 for the auto pattern task, you only need to scan sets of real trees. For instance, given a collection of 20k trees, and a subclass of 100 trees, could we identify what are the distinctive attributes of those 100 trees? If so, we should be able to generate a pattern expression that permits to find other trees of its kind. 
 
 
