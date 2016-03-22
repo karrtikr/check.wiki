@@ -136,9 +136,9 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 **Goal**: Developing the full vocabulary for my patterns
 
-* I'll initiate the creating of the documentation of my vocabulary for patterns.
-
 * I'll code to convert user's input string into a pattern that can be evaluated by the eval function used in the prototype.
+
+* I'll start writing the documentation of my vocabulary for patterns along with the code.
 
 **Week 3 - Week 4 (6 June - 19 June)**
 
@@ -196,7 +196,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * The final software will be hosted on github by the end of this period.
 
-**Future Work -** Continue working over the developed module forever. I'll love to see future implementations on it.
+**Future Work -** Continue working over the developed ETE module forever. I'll love to see future implementations on it.
 
 I'll be writing my notes through out the progress. Later on I'll write IPython notebook tutorials for the work I'll have done.
 
