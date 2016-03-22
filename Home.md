@@ -117,7 +117,9 @@ regarding the visualization, I was thinking more on a face-to-face representatio
 
 I have planned to develop the Python API based usage for my search ETE feature along with all of the phases. Additionally I'll be writing tests side by side. Solving all the bugs in the last is really a bad idea as compared to not letting them emerge. However, if any hiccups still persists, I'll try to solve them before merging the final work.
 
-Like other ETE features, after API is ready, creating a command line tool is simple too. It just calls a function and then the process proceeds. In setup.py one can see something like entry_points which define the command line tool, it would be ete_search.py in our case.
+Like other ETE features, after API is ready, creating a command line tool is simple too. It just calls a function and then the process proceeds. In setup.py one can see something like entry_points which define the command line tool, it would be ete_search.py in our case. For instance, in case of visualisation part command will look something like:
+
+ete3 --show  --pattern TreePattern --target_tree MyTree.nw
 
 ##Timeline(Tentative)   
 
