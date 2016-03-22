@@ -110,7 +110,7 @@ pattern=extract_pattern([tree1,tree2,tree3],default=True,custom_attributes)
 
 ####Phase 4: Developing a visualization framework to highlight tree matches and differences
 
-
+For this phase, as of now I am planning to create a face-to-face representation of two trees, where matching of the partitions can be highlighted. 
 regarding the visualization, I was thinking more on a face-to-face representation of two trees, where matching the partitions can be highlighted or, similarly, I layout that permits to highlight what parts of a tree pattern are found in a given tree... But this is an optional task.
 
 ####Common works
