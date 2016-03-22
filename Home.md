@@ -142,7 +142,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 **Week 3 - Week 4 (6 June - 19 June)**
 
-**Goal**: Developing the search engine
+**Goal**: Implementing the search engine
 
 * I'll start first with implementing the basic search. I'll take [jaime's](https://github.com/jhcepas) [work](https://github.com/etetoolkit/treematcher) as my starting point.
 
@@ -156,7 +156,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 **Week 5 - Week 7 (20 June - 10 July)**
 
-**Goal**: Developing the way to auto generate patterns
+**Goal**: Implementing the way to auto generate patterns
 
 * Not less to say this will be not be a easy task and I will require some expertise and guidance.
 
@@ -172,11 +172,13 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 **Goal**: Developing the visualization framework
 
-* Remove NetworkX drawing package out of the proper package and implement it as a add-on for NetworkX while it being hosted on github under the umbrella of NetworkX.
+* I'll learn Qt4 drawing system in more detail.
 
-* Finishing/fixing bugs for existing add-ons so far.
+* Will create the custom visualisation layout as described using ETE's rendering engine. 
 
 **Week 10 - Week 11 (25 July - 8 August)**
+
+**Goal**: Command line and API based usage
 
 * I will develop the Python API based usage for my search ETE feature.
 
