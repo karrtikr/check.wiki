@@ -119,7 +119,7 @@ I have planned to develop the Python API based usage for my search ETE feature a
 
 Like other ETE features, after API is ready, creating a command line tool is simple too. It just calls a function and then the process proceeds. In setup.py one can see something like entry_points which define the command line tool, it would be ete_search.py in our case. For instance, in case of visualisation part command will look something like:
 
-ete3 --show  --pattern TreePattern --target_tree MyTree.nw
+```ete3 --show  --pattern TreePattern --target_tree MyTree.nw```
 
 ##Timeline(Tentative)   
 
