@@ -121,6 +121,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 ##Timeline(Tentative)   
 
+
 **Community Bonding Period (April 22 - May 22)**
 
 **Goal**: Community Bonding
@@ -149,13 +150,12 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * I'll also be testing my work side by side.
 
-**Mid term Evaluation**
 
 * I'll implement parellisation and other algorithm improvements if any.
 
 * Fix bugs if any
 
-**Week 5 - Week 7 (20 June - 26 June)**
+**Week 5(20 June - 26 June)**
 
 **Goal**: Developing the way to auto generate patterns
 
@@ -163,11 +163,13 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * I'll ask guidance of my mentor and will learn more on matching learning and data mining.
 
+**Mid term Evaluation**
+
 * I'll will follow the steps as described in 'Phase 3' and would implement the improvements as directed by my mentor.
 
 * I will writing my ETE module and all the tests side by side.
 
-**Week 8 - Week 10 (27 June - 3 July)**
+**Week 6 (27 June - 3 July)**
 
 **Goal**: Developing the visualization framework
 
@@ -175,7 +177,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * Finishing the add-on after writing tests
 
-**Week 11 - Week 12 (4 July - 17 July)**
+**Week 7 - Week 8 (4 July - 17 July)**
 
 **Goal**: Developing the visualization framework
 
@@ -183,7 +185,15 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * Finishing/fixing bugs for existing add-ons so far.
 
-**Future Work -** Continue working over the developed framework forever. I'll love to see future implementations on it.
+**Week 9 - Week 10 (18 July - 31 July)**
+
+**Week 11 - Week 13 (1 August - 22 August)**
+
+**Goal**: Software documentation & testing
+
+
+
+**Future Work -** Continue working over the developed module forever. I'll love to see future implementations on it.
 
 I'll be writing my notes through out the progress. Later on I'll write IPython notebook tutorials for the work I'll have done.
 
@@ -192,7 +202,7 @@ I would be able to devote 40 - 50 hours a week during the project, since I have 
 
 ### Notes
 
-* I have no major commitments for this summer and I am positive that I will be able to contribute for about 40-50 hours a week for the project. I will try my best and would hard to complete the optional goal as well.
+* I have no major commitments for this summer and I am positive that I will be able to contribute for about 40-50 hours a week for the project. I will try my best and would work hard to complete all my goals.
 
 * I am very enthusiastic about my work being beneficial to other people in the open source community. I'll keep on seeing the work done by me and fixing issues if they emerge in future.
 
