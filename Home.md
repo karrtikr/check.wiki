@@ -136,9 +136,9 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 **Goal**: Developing the full vocabulary for my patterns
 
-* I'll initiate the creating the documentation of my vocabulary for patterns.
+* I'll initiate the creating of the documentation of my vocabulary for patterns.
 
-* I'll code to convert user's input string to a pattern that can be evaluated by the eval function used in the prototype.
+* I'll code to convert user's input string into a pattern that can be evaluated by the eval function used in the prototype.
 
 **Week 3 - Week 4 (6 June - 19 June)**
 
@@ -150,12 +150,11 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * I'll also be testing my work side by side.
 
-
 * I'll implement parellisation and other algorithm improvements if any.
 
 * Fix bugs if any
 
-**Week 5(20 June - 26 June)**
+**Week 5 - Week 7 (20 June - 10 July)**
 
 **Goal**: Developing the way to auto generate patterns
 
@@ -169,15 +168,7 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * I will writing my ETE module and all the tests side by side.
 
-**Week 6 (27 June - 3 July)**
-
-**Goal**: Developing the visualization framework
-
-* In this period I'll be writing Python wrappers of Lemon Graph library functions
-
-* Finishing the add-on after writing tests
-
-**Week 7 - Week 8 (4 July - 17 July)**
+**Week 8 - Week 9 (11 July - 24 July)**
 
 **Goal**: Developing the visualization framework
 
@@ -185,13 +176,23 @@ Like other ETE features, after API is ready, creating a command line tool is sim
 
 * Finishing/fixing bugs for existing add-ons so far.
 
-**Week 9 - Week 10 (18 July - 31 July)**
+**Week 10 - Week 11 (25 July - 8 August)**
 
-**Week 11 - Week 13 (1 August - 22 August)**
+* I will develop the Python API based usage for my search ETE feature.
+
+* After API is ready, I will be creating the command line tool for my feature.
+
+* I will be completing any pending tasks, if any.
+
+**Week 12 - Week 13 (8 August - 22 August)**
 
 **Goal**: Software documentation & testing
 
+* I will be completing the tests and documentation for every class and function I have implemented.
 
+* Buffer period
+
+* The final software will be hosted on github by the end of this period.
 
 **Future Work -** Continue working over the developed module forever. I'll love to see future implementations on it.
 
